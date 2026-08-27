@@ -12,8 +12,12 @@ export default defineConfig({
     'Documentation for ATiP — the Autonomous AI Test Intelligence Platform. Step-by-step guides for every feature.',
   lastUpdated: true,
   cleanUrls: true,
-  head: [['meta', { name: 'theme-color', content: '#7c3aed' }]],
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', href: `${base}favicon.png` }],
+    ['meta', { name: 'theme-color', content: '#7c3aed' }],
+  ],
   themeConfig: {
+    logo: '/favicon.png',
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Guide', link: '/guide/getting-started' },
