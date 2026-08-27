@@ -1,0 +1,15 @@
+{
+  "name": "qanexus-docs",
+  "version": "1.0.0",
+  "description": "Public documentation for the ATiP / QANexus Autonomous AI Test Intelligence Platform.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
